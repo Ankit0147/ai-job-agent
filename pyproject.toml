@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-job-agent"
+version = "0.1.0"
+description = "Human-in-the-loop AI job-search agent: deterministic scoring, SQLite agent memory, token-budgeted context, MCP server. Stdlib only."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Edla Ankit" }]
+dependencies = []
+
+[project.scripts]
+ai-job-agent = "ai_job_agent.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+ai_job_agent = ["sample_data/*.json"]
